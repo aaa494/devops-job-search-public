@@ -1,0 +1,16 @@
+.env
+cookies/
+output/
+jobs.db
+last_run.txt
+logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+credentials/
+reports/
+user_config.json
+resume/base_resume.json
+.DS_Store
+.claude/
